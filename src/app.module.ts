@@ -47,6 +47,8 @@ import { ReportesModule } from './modules/reportes/reportes.module';
 
 import { MonitoreoModule } from './modules/monitoreo/monitoreo.module';
 
+import { NotificacionesModule } from './modules/notificaciones/notificaciones.module';
+
 /**
  * ══════════════════════════════════════════════════════
  * Módulo raíz de VisionCare AI
@@ -105,6 +107,7 @@ import { MonitoreoModule } from './modules/monitoreo/monitoreo.module';
     SincronizacionModule,
     ReportesModule,
     MonitoreoModule,
+    NotificacionesModule, // push al usuario (el móvil la lee en voz 1-2 veces)
   ],
 
   controllers: [HealthController],
